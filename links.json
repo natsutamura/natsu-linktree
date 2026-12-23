@@ -1,20 +1,40 @@
 {
   "profile": {
     "name": "Ray",
-    "bio": "an ordinary content creator",
-    "avatar": "assets/avatar.jpg",
+    "bio": "the short guy 🤏",
+    "avatar": "assets/avatar_wdyrk.jpg",
     "followers": "2K followers",
     "seo": {
-      "title": "Ray — an ordinary content creator",
+      "title": "Ray — the short guy 🤏",
       "description": "Ray — an ordinary content creator. Graphic designer: logo & branding, social media, UI/UX."
     }
   },
   "socials": [
-    { "name": "TikTok", "icon": "tiktok", "url": "https://tiktok.com/@raybacabuku" },
-    { "name": "WhatsApp", "icon": "whatsapp", "url": "https://api.whatsapp.com/send?phone=6285157677224" },
-    { "name": "Instagram", "icon": "instagram", "url": "https://instagram.com/natsutamura" },
-    { "name": "Facebook", "icon": "facebook", "url": "https://www.facebook.com/rayyplayid" },
-    { "name": "YouTube", "icon": "youtube", "url": "https://www.youtube.com/channel/UCc9N1sfGO6BuGeyFGbUchfQ" }
+    {
+      "name": "TikTok",
+      "icon": "tiktok",
+      "url": "https://tiktok.com/@raybacabuku"
+    },
+    {
+      "name": "WhatsApp",
+      "icon": "whatsapp",
+      "url": "https://api.whatsapp.com/send?phone=6285157677224"
+    },
+    {
+      "name": "Instagram",
+      "icon": "instagram",
+      "url": "https://instagram.com/natsutamura"
+    },
+    {
+      "name": "Facebook",
+      "icon": "facebook",
+      "url": "https://www.facebook.com/rayyplayid"
+    },
+    {
+      "name": "YouTube",
+      "icon": "youtube",
+      "url": "https://www.youtube.com/channel/UCc9N1sfGO6BuGeyFGbUchfQ"
+    }
   ],
   "about": {
     "title": "About Me",
